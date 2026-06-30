@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Super Market Customer Login</title>
+
+<link rel="stylesheet" href="customer.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="login-box">
+
+<h1>FreshMart</h1>
+
+<h2>Customer Login</h2>
+
+<input type="email" id="loginEmail" placeholder="Email">
+
+<input type="password" id="loginPassword" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="loginMsg"></p>
+
+</div>
+
+<div class="register-box">
+
+<h2>Customer Registration</h2>
+
+<input type="text" id="name" placeholder="Customer Name">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="password" id="password" placeholder="Password">
+
+<input type="text" id="phone" placeholder="Phone Number">
+
+<button onclick="registerCustomer()">
+Register
+</button>
+
+</div>
+
+</div>
+
+<section class="customer-section">
+
+<h2>Customer Details</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tableBody">
+
+</tbody>
+
+</table>
+
+</section>
+
+<script src="customer.js"></script>
+
+</body>
+</html>

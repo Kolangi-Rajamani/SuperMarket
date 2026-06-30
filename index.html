@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Market</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+<header>
+<div class="logo">
+<h1 style="color:white">Super Market</h1>
+</div>
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li class="dropdown">
+<a href="products.html">
+<i class="fa-solid fa-caret-down"></i>
+Products</a>
+<ul class="dropdown-menu">
+<li><a href="#">Vegetables</a></li>
+
+<li><a href="#">Fruits</a></li>
+
+<li><a href="#">Dairy</a></li>
+
+<li><a href="#">Groceries</a></li>
+
+<li><a href="#">Snacks</a></li>
+
+<li><a href="#">Beverages</a></li>
+
+</ul>
+
+</li>
+ <li><a href="#">Categories</a></li>
+<li><a href="#">Offers</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="#">Login</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li><a href="customer.html">Customer</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Fresh Groceries Delivered</h1>
+<p>Quality Products at Affordable Prices</p>
+<button>Shop Now</button>
+</section>
+
+<section>
+<h2>Product Categories</h2>
+
+<div class="category-container">
+<div class="category">
+<img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=500">
+<h3>Vegetables</h3>
+</div>
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=500">
+<h3>Fruits</h3>
+</div>
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=500">
+<h3>Dairy</h3>
+</div>
+
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500">
+<h3>Bakery</h3>
+</div>
+</div>
+</section>
+
+<section>
+
+<h2>Featured Products</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1576186726115-4d51596775d1?w=500">
+<h3>Fresh Apple</h3>
+<p>$5.99</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=500">
+<h3>Milk</h3>
+<p>$2.50</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=500">
+<h3>Bread</h3>
+<p>$1.80</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=500">
+<h3>Orange Juice</h3>
+<p>$4.20</p>
+<button>Add to Cart</button>
+</div>
+</div>
+</section>
+<section class="cart-container">
+
+<h1>Your Shopping Cart</h1>
+
+<div class="cart-content">
+
+<div class="cart-items">
+
+<div class="cart-item" data-price="120">
+
+<img src="https://via.placeholder.com/120" alt="">
+
+<div class="details">
+
+
+<h3>Fresh Apple</h3>
+
+<p>₹120 / Kg</p>
+
+<div class="quantity">
+
+<button>-</button>
+
+<input type="number" value="1">
+
+<button>+</button>
+
+</div>
+
+</div>
+
+<div class="price">
+
+₹120
+</div>
+</div>
+
+<button class="remove">
+<i class="fa-solid fa-trash"></i>
+</button>
+
+</div>
+</div>
+<div class="cart-items">
+<div class="cart-item" data-price="55">
+
+<img src="https://via.placeholder.com/120" alt="">
+
+<div class="details">
+
+<h3>Milk Packet</h3>
+
+<p>₹55</p>
+
+<div class="quantity">
+
+<button>-</button>
+
+<input type="number" value="1">
+
+<button>+</button>
+
+
+
+</div>
+</div>
+<div class="price">
+
+₹55
+
+</div>
+</div>
+<button class="remove">
+<i class="fa-solid fa-trash"></i>
+</button>
+
+</div>
+
+</div>
+
+
+<div class="summary">
+
+<h2>Order Summary</h2>
+
+<div class="summary-row">
+<span>Items</span>
+<span>3</span>
+</div>
+
+<div class="summary-row">
+<span>Subtotal</span>
+<span>₹230</span>
+</div>
+
+<div class="summary-row">
+<span>Delivery</span>
+<span>₹40</span>
+</div>
+
+<div class="summary-row total">
+<span>Total</span>
+<span>₹270</span>
+</div>
+
+<button class="checkout">
+Proceed to Checkout
+</button>
+
+</div>
+
+</div>
+
+</section>
+<section>
+    <section>
+<div class="container">
+
+    <!-- Left Side -->
+    <div class="left-section">
+
+        <h1>FreshMart</h1>
+
+        <h2>Welcome Back!</h2>
+
+        <p>
+            Login to continue shopping for fresh vegetables,
+            fruits, groceries and daily essentials.
+        </p>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png"
+        alt="Shopping">
+    </div>
+   
+
+    <!-- Right Side -->
+    
+    <div class="right-section">
+
+        <form action="#" method="post">
+
+            <h2>Login</h2>
+
+            <!-- Email -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                type="email"
+                name="email"
+                placeholder="Enter Email"
+                required>
+
+            </div>
+
+            <!-- Password -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                type="password"
+                name="password"
+                placeholder="Enter Password"
+                required>
+
+            </div>
+
+            <!-- Remember -->
+            <div class="options">
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Remember Me
+
+                </label>
+
+                <a href="#">Forgot Password?</a>
+
+            </div>
+
+            <!-- Login Button -->
+            <button type="submit">
+                Login
+            </button>
+
+            <!-- OR -->
+            <div class="or">
+                OR
+            </div>
+
+            <!-- Social Login -->
+            <div class="social-login">
+
+                <button type="button">
+                    <i class="fa-brands fa-google"></i>
+                    Google
+                </button>
+
+                <button type="button">
+                    <i class="fa-brands fa-facebook"></i>
+                    Facebook
+                </button>
+
+            </div>
+</section>
+
+
+
+<section class="offer">
+<h2>Special Offer</h2>
+<h1>Flat 30% OFF on Weekend Shopping</h1>
+<p>Shop Today & Save More!</p>
+</section>
+<section class="about">
+<h2>About Us</h2>
+<p>
+Our supermarket provides fresh vegetables, fruits, groceries, dairy products,
+household essentials, and daily needs at the best prices. We focus on quality,
+customer satisfaction, and fast delivery.
+</p>
+</section>
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Email : supermarket@gmail.com</p>
+<p>Phone : +91 9876543210</p>
+<p>Address : Chennai, Tamil Nadu</p>
+</section>
+<script src="script.js"></script>
+<footer>
+<p>© 2026 Super Market. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

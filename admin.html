@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Super Market Admin Panel</title>
+
+<link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>FreshMart</h2>
+
+<ul>
+
+<li class="active">Dashboard</li>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+
+<li>Orders</li>
+
+<li>Customers</li>
+
+<li>Reports</li>
+
+<li>Logout</li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<h1>Admin Dashboard</h1>
+
+<!-- Cards -->
+
+<div class="cards">
+
+<div class="card">
+<h2>Total Products</h2>
+<h1 id="products">0</h1>
+</div>
+
+<div class="card">
+<h2>Total Orders</h2>
+<h1 id="orders">0</h1>
+</div>
+
+<div class="card">
+<h2>Customers</h2>
+<h1 id="customers">0</h1>
+</div>
+
+<div class="card">
+<h2>Revenue</h2>
+<h1 id="revenue">₹0</h1>
+</div>
+
+</div>
+
+<!-- Add Product -->
+
+<div class="add-product">
+
+<h2>Add Product</h2>
+
+<input type="text" id="name" placeholder="Product Name">
+
+<input type="number" id="price" placeholder="Price">
+
+<button onclick="addProduct()">
+Add Product
+</button>
+
+</div>
+
+<!-- Product Table -->
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Price</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tableBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Email : supermarket@gmail.com</p>
+<p>Phone : +91 9876543210</p>
+<p>Address : Chennai, Tamil Nadu</p>
+</section>
+ <footer>
+<p>© 2026 Super Market. All Rights Reserved.</p>
+</footer>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
